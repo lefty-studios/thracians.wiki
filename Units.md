@@ -12,9 +12,21 @@ Thracian Peltast: Citizen-soldier peltast.</br>
 
 Thracian Swordsman: Citizen-soldier swordsman. </br>
 
+![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thra_infantry_archer_b.png)
+
+Thracian Archer: Citizen-soldier archer. </br>
+
+![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thrace_infantry_swordsman_1.png)
+
+Thracian Rhomphaia: Citizen-soldier spearman. </br>
+
 ![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thrace_cavalry_javelinist.png) </br>
 
 Thracian Skirmisher Calvary: Citizen-soldier skirmisher calvary </br>
+
+![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thra_cavalry_archer_b.png) </br>
+
+Thracian Archer Calvary: Citizen-soldier archer calvary </br>
 
 **Champions** </br>
 
