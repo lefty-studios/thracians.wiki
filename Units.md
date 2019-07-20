@@ -8,7 +8,7 @@ Thracian Woman: Same as base woman unit. </br>
 
 Thracian Peltast: Citizen-soldier peltast.</br>
 
-![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thrace_infantry_swordsman.png)
+![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thra_infantry_swordsman_b.png)
 
 Thracian Swordsman: Citizen-soldier swordsman. </br>
 
@@ -16,6 +16,31 @@ Thracian Swordsman: Citizen-soldier swordsman. </br>
 
 Thracian Skirmisher Calvary: Citizen-soldier skirmisher calvary </br>
 
+**Champions** </br>
+
+![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thracian_rhomphaia.png)
+
+Thracian Black Cloak: Champion swordsman </br>
+
+![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thrace_champion_cavalry.png)
+
+Thracian Royal Calvary: Champion skirmisher calvary </br>
+
+![](https://github.com/0ad/0ad/blob/master/binaries/data/mods/public/art/textures/ui/session/portraits/units/mace_thureophoros.png)
+
+Thracian Peltast: Champion skirmisher </br>
+
+**Naval Units** </br>
+
+![](https://github.com/0ad/0ad/blob/master/binaries/data/mods/public/art/textures/ui/session/portraits/units/hele_ship_fishing.png)
+
+Fishing Boat </br>
+
+![](https://github.com/0ad/0ad/blob/master/binaries/data/mods/public/art/textures/ui/session/portraits/units/hele_ship_trireme.png)
+
+Pirated Trireme </br>
+
+**Legacy Units**
 **Greek-influenced Units:**
 
 ![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thrace_spearman.png)
@@ -44,27 +69,4 @@ Romanized Spearman: Citizen-soldier spearman </br>
 
 Lancer Calvary: Citizen-soldier Lancer Calvary </br>
 
-**Champions** </br>
-
-![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thracian_rhomphaia.png)
-
-Thracian Black Cloak: Champion swordsman </br>
-
-![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/units/thrace_champion_cavalry.png)
-
-Thracian Royal Calvary: Champion skirmisher calvary </br>
-
-![](https://github.com/0ad/0ad/blob/master/binaries/data/mods/public/art/textures/ui/session/portraits/units/mace_thureophoros.png)
-
-Thracian Peltast: Champion skirmisher </br>
-
-**Naval Units** </br>
-
-![](https://github.com/0ad/0ad/blob/master/binaries/data/mods/public/art/textures/ui/session/portraits/units/hele_ship_fishing.png)
-
-Fishing Boat </br>
-
-![](https://github.com/0ad/0ad/blob/master/binaries/data/mods/public/art/textures/ui/session/portraits/units/hele_ship_trireme.png)
-
-Pirated Trireme </br>
 
