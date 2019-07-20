@@ -1,3 +1,4 @@
+**Legacied as of 2019-07-20***
 * Pair Unlock Units:<br/>
 
 ![](https://github.com/lefty-studios/thracians/blob/master/art/textures/ui/session/portraits/technologies/thrace_champion_greek.png)
